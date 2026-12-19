@@ -1,0 +1,6 @@
+{
+  "name": "शेरू भाई: एक डॉलर बनाम डूम्सडे",
+  "description": "ब्राइट 3D ओपन-वर्ल्ड एक्शन गेम — शेरू भाई के रूप में लग्ज़री शहर में रॉयल बाइक और सुपरकार चलाएं, एक डॉलर इकट्ठा करें, और डूम्सडे को हराकर परिवार को बचाएं।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
